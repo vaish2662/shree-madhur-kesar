@@ -2,7 +2,7 @@ import mangoImg from "../assets/Mango_IMG.PNG";
 import kesarImg from "../assets/KesarMangoes.PNG";
 import mangoImg1 from "../assets/Mango_img1.jpeg";
 import mangoImg2 from "../assets/Mango_img2.jpeg";
-import mangoImg3 from "../assets/Mango_img3.jpeg";
+import mangoPulp from "../assets/mango_pulp.png";
 import mangoImg4 from "../assets/Mango_img4.jpeg";
 import mangoCandy from "../assets/mango candy.jpeg";
 import AamPapad from "../assets/AamPapad.jpeg"
@@ -41,7 +41,7 @@ export default [
     name: "Mango Pulp ",
     price: "₹180 / 500g",
     category: "Processed",
-    image: mangoImg3,
+    image: mangoPulp,
     badge: null,
     description: "Ready-to-use Kesar mango pulp. Perfect for shakes, ice creams, lassi, and desserts. No added colour or sugar.",
   },
