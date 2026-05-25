@@ -23,7 +23,7 @@
 import { ref } from 'vue';
 const props = defineProps({ product: Object });
 const hovered = ref(false);
-const whatsappLink = `https://wa.me/91XXXXXXXXXX?text=${encodeURIComponent(`Hello! I'd like to order ${props.product.name} (${props.product.price}). Please confirm availability.`)}`;
+const whatsappLink = `https://wa.me/917588525858?text=${encodeURIComponent(`Hello! I'd like to order ${props.product.name} (${props.product.price}). Please confirm availability.`)}`;
 </script>
 
 <style scoped>

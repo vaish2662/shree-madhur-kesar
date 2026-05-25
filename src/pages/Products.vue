@@ -48,7 +48,7 @@
           <h3>Bulk & Corporate Orders</h3>
           <p>Looking to order in bulk for your office, event, or gifting? We offer special pricing for large orders. Get in touch!</p>
         </div>
-        <a href="https://wa.me/91XXXXXXXXXX?text=Hello! I'm interested in placing a bulk order for mangoes." target="_blank" class="bulk-btn">
+        <a href="https://wa.me/917588525858?text=Hello! I'm interested in placing a bulk order for mangoes." target="_blank" class="bulk-btn">
           Request Bulk Quote
         </a>
       </div>

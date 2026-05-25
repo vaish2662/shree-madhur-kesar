@@ -3,33 +3,27 @@ import kesarImg from "../assets/KesarMangoes.PNG";
 import mangoImg1 from "../assets/Mango_img1.jpeg";
 import mangoImg2 from "../assets/Mango_img2.jpeg";
 import mangoImg3 from "../assets/Mango_img3.jpeg";
-import mangoImg4 from "../assets/Mango_img4.jpeg"
+import mangoImg4 from "../assets/Mango_img4.jpeg";
+import mangoCandy from "../assets/mango candy.jpeg";
+import AamPapad from "../assets/AamPapad.jpeg"
 
 export default [
   {
     id: 1,
     name: "Kesar Mango",
-    price: "₹1200 / dozen",
+    price: "₹1000 / dozen",
     category: "Fresh Mangoes",
-    image: mangoImg,
+    image: kesarImg,
     badge: "Best Seller",
     description: "Premium GI-tagged Kesar mangoes from Gir, Gujarat. Rich saffron colour, incredible aroma, and unmatched sweetness.",
   },
-  {
-    id: 2,
-    name: "Kesar Mango (Economy)",
-    price: "₹900 / dozen",
-    category: "Fresh Mangoes",
-    image: kesarImg,
-    badge: null,
-    description: "Same authentic Kesar flavour at a budget-friendly price. Perfect for families and bulk orders.",
-  },
+  
   {
     id: 3,
     name: "Aam Papad (Mango Candy)",
     price: "₹250 / 500g",
     category: "Mango Treats",
-    image: mangoImg1,
+    image: AamPapad,
     badge: "New",
     description: "Traditional sun-dried mango leather made from 100% Kesar pulp. No preservatives, pure mango goodness.",
   },
@@ -38,7 +32,7 @@ export default [
     name: "Dried Mango Slices",
     price: "₹350 / 500g",
     category: "Mango Treats",
-    image: mangoImg4,
+    image: mangoCandy,
     badge: null,
     description: "Chewy, naturally sweet dried mango slices. Great as a snack, in desserts, or gifting. Made from Grade-A Kesar.",
   },
@@ -51,13 +45,5 @@ export default [
     badge: null,
     description: "Ready-to-use Kesar mango pulp. Perfect for shakes, ice creams, lassi, and desserts. No added colour or sugar.",
   },
-  {
-    id: 6,
-    name: "Kesar Mango Gift Box",
-    price: "₹1500 / box",
-    category: "Gift Sets",
-    image: mangoImg2,
-    badge: "Gift",
-    description: "A beautifully curated gift box with fresh Kesar mangoes and assorted mango treats. Ideal for festivals and occasions.",
-  },
+
 ];

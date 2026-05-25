@@ -20,7 +20,7 @@
       </p>
       <div class="hero-actions">
         <RouterLink to="/products" class="btn-primary">Explore Products</RouterLink>
-        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="btn-whatsapp">
+        <a href="https://wa.me/917588525858" target="_blank" class="btn-whatsapp">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.855L.057 23.882l6.18-1.622A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.87 9.87 0 01-5.031-1.378l-.36-.214-3.733.979.998-3.648-.235-.374A9.862 9.862 0 012.106 12C2.106 6.579 6.579 2.106 12 2.106c5.42 0 9.894 4.473 9.894 9.894 0 5.42-4.474 9.894-9.894 9.894z"/></svg>
           Chat on WhatsApp
         </a>
@@ -109,13 +109,60 @@
       </div>
     </div>
   </section>
+ <!-- FSSAI TRUST BADGE -->
+<section class="trust-section">
+  <div class="container">
+    <div class="trust-card">
+      <div class="trust-left">
+        <div class="trust-tag">✅ Government Certified</div>
+        <h3 class="trust-title">FSSAI Registered Business</h3>
+        <p class="trust-desc">
+          Shree Madhur Kesar Mango is officially registered under the 
+          <strong>Food Safety and Standards Authority of India (FSSAI)</strong>, 
+          Government of Maharashtra. You can trust that our products meet 
+          all food safety standards.
+        </p>
+        <div class="trust-details">
+          <div class="trust-detail-item">
+            <span class="td-label">Registration No.</span>
+            <span class="td-value">21522233000187</span>
+          </div>
+          <div class="trust-detail-item">
+            <span class="td-label">Valid Until</span>
+            <span class="td-value">03-02-2027</span>
+          </div>
+          <div class="trust-detail-item">
+            <span class="td-label">Issued By</span>
+            <span class="td-value">FDA Maharashtra</span>
+          </div>
+        </div>
+      </div>
+      <div class="trust-right">
+        <img 
+          src="../assets/FsaiImage.jpeg" 
+          alt="FSSAI Registration Certificate - Shree Madhur Kesar Mango"
+          class="cert-img"
+          @click="showCert = true"
+        />
+        <p class="cert-hint">🔍 Click to view full certificate</p>
+      </div>
+    </div>
+  </div>
 
+  <!-- Lightbox -->
+  <div class="lightbox" v-if="showCert" @click="showCert = false">
+    <div class="lightbox-inner">
+      <button class="lb-close" @click="showCert = false">✕</button>
+      <img src="../assets/FsaiImage.jpeg" alt="FSSAI Certificate" />
+    </div>
+  </div>
+</section>
   <!-- CTA BANNER -->
   <section class="cta-section">
     <div class="cta-content">
       <h2 class="cta-title">Ready to taste the difference?</h2>
       <p class="cta-subtitle">Order directly on WhatsApp. Fresh mangoes delivered to your door.</p>
-      <a href="https://wa.me/91XXXXXXXXXX?text=Hello! I'd like to place an order for fresh Kesar mangoes." target="_blank" class="cta-btn">
+      <a href="https://wa.me/917588525858?text=Hello! I'd like to place an order for fresh Kesar mangoes." target="_blank" class="cta-btn">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.855L.057 23.882l6.18-1.622A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.894a9.87 9.87 0 01-5.031-1.378l-.36-.214-3.733.979.998-3.648-.235-.374A9.862 9.862 0 012.106 12C2.106 6.579 6.579 2.106 12 2.106c5.42 0 9.894 4.473 9.894 9.894 0 5.42-4.474 9.894-9.894 9.894z"/></svg>
         Order on WhatsApp Now
       </a>
@@ -126,7 +173,8 @@
 <script setup>
 import ProductCard from '../components/ProductCard.vue';    
 import products from '../data/product';
-
+import { ref } from 'vue'
+const showCert = ref(false)
 const featuredProducts = products.slice(0, 3);
 
 const features = [
@@ -140,8 +188,7 @@ const features = [
 
 const testimonials = [
   { name: 'Priya Sharma', location: 'Pune', text: 'The Kesar mangoes are absolutely divine! The flavour is incomparable to anything I\'ve bought from a market. Will order every season.' },
-  { name: 'Rahul Mehta', location: 'Mumbai', text: 'Ordered the gift box for Diwali and my family loved it. The dried mango slices are addictive! Fresh and natural, just as promised.' },
-  { name: 'Sunita Joshi', location: 'Nashik', text: 'The mango candy (aam papad) takes me back to my childhood. Pure Kesar taste, no artificial flavours. Highly recommend!' },
+  { name: 'Sunita Joshi', location: 'Nanded', text: 'The mango candy (aam papad) takes me back to my childhood. Pure Kesar taste, no artificial flavours. Highly recommend!' },
 ];
 </script>
 
@@ -481,5 +528,119 @@ const testimonials = [
   .hero-actions { justify-content: center; }
   .hero-stats { justify-content: center; }
   .hero-visual { display: none; }
+}
+
+/* TRUST / FSSAI SECTION */
+.trust-section { padding: 80px 0; background: #fff; }
+.trust-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 48px;
+  align-items: center;
+  background: linear-gradient(135deg, #f0fff6, #e8fdf0);
+  border: 1.5px solid rgba(37,211,102,0.25);
+  border-radius: 24px;
+  padding: 48px;
+}
+.trust-tag {
+  display: inline-block;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #128C7E;
+  background: rgba(37,211,102,0.12);
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.trust-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  color: #1a0a00;
+  margin: 0 0 14px;
+}
+.trust-desc {
+  font-family: 'Nunito', sans-serif;
+  color: #5a3a1a;
+  font-size: 0.97rem;
+  line-height: 1.7;
+  margin: 0 0 24px;
+  max-width: 480px;
+}
+.trust-details { display: flex; flex-direction: column; gap: 10px; }
+.trust-detail-item { display: flex; gap: 12px; align-items: center; }
+.td-label {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #7a5030;
+  min-width: 130px;
+}
+.td-value {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a0a00;
+}
+.trust-right { text-align: center; }
+.cert-img {
+  width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  cursor: pointer;
+  transition: transform 0.2s;
+  border: 2px solid rgba(37,211,102,0.2);
+}
+.cert-img:hover { transform: scale(1.03); }
+.cert-hint {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.78rem;
+  color: #7a5030;
+  margin-top: 8px;
+}
+
+/* LIGHTBOX */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.lightbox-inner {
+  position: relative;
+  max-width: 600px;
+  width: 100%;
+}
+.lightbox-inner img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+.lb-close {
+  position: absolute;
+  top: -16px; right: -16px;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 700;
+  color: #1a0a00;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+  .trust-card { grid-template-columns: 1fr; padding: 28px; }
+  .trust-right { order: -1; }
+  .cert-img { width: 140px; }
 }
 </style>

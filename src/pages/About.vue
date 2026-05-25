@@ -31,7 +31,7 @@
             <div class="section-tag-alt">Who We Are</div>
             <h2 class="story-title">From Our Orchard to Your Table</h2>
             <p class="story-text">
-              Shree Madhur Kesar Mango is a family-owned orchard rooted in <strong>Nanded, Maharashtra</strong>.
+              Shri Madhur Kesar Mango is a family-owned orchard rooted in <strong>Nanded, Maharashtra</strong>.
               Our trees gave us their very first fruit in <strong>2008</strong> — a moment our family still 
               cherishes. By <strong>2010</strong>, we began selling those mangoes directly from our home 
               in Nanded, farm fresh with no middlemen and no compromise on quality.
