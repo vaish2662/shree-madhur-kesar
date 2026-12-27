@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shrimadhurkesar.com/sitemap.xml
+Sitemap: https://www.shrimadhurkesar.com/sitemap.xml
