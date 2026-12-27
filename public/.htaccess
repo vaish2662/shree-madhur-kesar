@@ -1,0 +1,15 @@
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Redirect alternate domains to the primary .com domain
+RewriteCond %{HTTP_HOST} !^shrimadhurkesar\.com$ [NC]
+RewriteRule ^(.*)$ https://shrimadhurkesar.com/$1 [R=301,L]
+
+# Vue Router HTML5 history fallback
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+RewriteRule ^ index.html [L]
