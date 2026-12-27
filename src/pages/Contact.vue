@@ -27,13 +27,13 @@
                 </div>
                 <div>
                   <div class="info-label">WhatsApp (Fastest)</div>
-                  <div class="info-value">+91 XXXXX XXXXX</div>
+                  <div class="info-value">+91 75885 25858</div>
                 </div>
                 <div class="info-arrow">→</div>
               </a>
 
               <!-- Email -->
-              <a href="mailto:YOUR_EMAIL@gmail.com" class="info-card email-card">
+              <a href="mailto:shreemadhurkesarmango@gmail.com" class="info-card email-card">
                 <div class="info-icon email-icon">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
                 </div>
