@@ -5,7 +5,7 @@ import About from "../pages/About.vue";
 import Contact from "../pages/Contact.vue";
 
 const siteName = "Shree Madhur Kesar Mango";
-const primaryDomain = "https://shrimadhurkesar.com";
+const primaryDomain = "https://www.shrimadhurkesar.com";
 
 const router = createRouter({
   history: createWebHistory(),
