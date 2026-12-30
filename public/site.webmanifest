@@ -1,0 +1,14 @@
+{
+  "name": "Shree Madhur Kesar Mango",
+  "short_name": "Madhur Kesar",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#c45e00",
+  "background_color": "#fff8e8",
+  "display": "standalone"
+}
