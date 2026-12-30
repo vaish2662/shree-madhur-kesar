@@ -4,7 +4,7 @@
       <RouterLink class="brand" to="/">
         <span class="brand-icon">🥭</span>
         <div class="brand-text">
-          <span class="brand-main">Shree Madhur</span>
+          <span class="brand-main">Shri Madhur</span>
           <span class="brand-sub">Kesar Mango</span>
         </div>
       </RouterLink>

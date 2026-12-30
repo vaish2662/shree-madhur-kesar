@@ -4,7 +4,7 @@ import Products from "../pages/Products.vue";
 import About from "../pages/About.vue";
 import Contact from "../pages/Contact.vue";
 
-const siteName = "Shree Madhur Kesar Mango";
+const siteName = "Shri Madhur Kesar Mango";
 const primaryDomain = "https://www.shrimadhurkesar.com";
 
 const router = createRouter({
@@ -43,7 +43,7 @@ const router = createRouter({
       meta: {
         title: "Contact & Mango Orders",
         description:
-          "Contact Shree Madhur Kesar Mango for fresh Kesar mango orders, bulk pricing, gift boxes, and mango product enquiries.",
+          "Contact Shri Madhur Kesar Mango for fresh Kesar mango orders, bulk pricing, gift boxes, and mango product enquiries.",
       },
     },
   ],

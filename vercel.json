@@ -1,4 +1,36 @@
 {
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "shrimadhurkesar.com" }],
+      "destination": "https://www.shrimadhurkesar.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "shrimadhurkesar.online" }],
+      "destination": "https://www.shrimadhurkesar.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.shrimadhurkesar.online" }],
+      "destination": "https://www.shrimadhurkesar.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "shrimadhurkesar.in" }],
+      "destination": "https://www.shrimadhurkesar.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.shrimadhurkesar.in" }],
+      "destination": "https://www.shrimadhurkesar.com/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
