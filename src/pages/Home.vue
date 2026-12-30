@@ -117,7 +117,7 @@
         <div class="trust-tag">✅ Government Certified</div>
         <h3 class="trust-title">FSSAI Registered Business</h3>
         <p class="trust-desc">
-          Shree Madhur Kesar Mango is officially registered under the 
+          Shri Madhur Kesar Mango is officially registered under the 
           <strong>Food Safety and Standards Authority of India (FSSAI)</strong>, 
           Government of Maharashtra. You can trust that our products meet 
           all food safety standards.
@@ -140,7 +140,7 @@
       <div class="trust-right">
         <img 
           src="../assets/FsaiImage.jpeg" 
-          alt="FSSAI Registration Certificate - Shree Madhur Kesar Mango"
+          alt="FSSAI Registration Certificate - Shri Madhur Kesar Mango"
           class="cert-img"
           @click="showCert = true"
         />

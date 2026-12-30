@@ -10,7 +10,7 @@
         <div class="section-tag">Our Story</div>
         <h1 class="about-title">A Family Rooted<br>in <span class="accent">Mango Love</span></h1>
         <p class="about-lead">
-          Since 2008, the Shree Madhur family has been growing the finest Kesar mangoes from our farm in 
+          Since 2008, the Shri Madhur family has been growing the finest Kesar mangoes from our farm in 
           Nanded, Maharashtra — delivering the authentic taste of India directly to your home.
         </p>
       </div>
